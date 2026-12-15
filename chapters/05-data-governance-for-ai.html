@@ -381,7 +381,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">November 16, 2026</p>
+      <p class="date-modified">December 7, 2026</p>
     </div>
   </div>
     
@@ -468,6 +468,7 @@ distinct from absence, for all three system classes, matching section
 <p><strong>Timeliness</strong> depends on whether the data reflects the world as it currently is, not as it was when collected. A model is a photograph of the patterns present at training time, and the world it operates on keeps moving after the photograph is taken. This gap between a fixed model and a moving world is the mechanism behind performance decay discussed in Chapter 1. Fraud techniques evolve, clinical practice guidelines update, hiring markets shift, and a model trained on last year’s patterns degrades against this year’s world even though its code is unchanged. Timeliness is therefore not a one-time check at training but a standing question that Chapter 9’s monitoring discipline exists to keep answering.</p>
 <p><strong>Validity</strong> asks whether a value falls within the range and format the field’s definition permits, and whether the definition itself still matches what the field is being used to mean. A validity failure that quality checks miss most often is not the malformed entry, which automated checks catch easily. It is the field being repurposed, an “other” category absorbing cases nobody built a proper category for. That category becomes a bucket that a model reads as one coherent thing when it is actually several unrelated ones.</p>
 <p>No dimension is checked by reading the data once. Each needs a specific test, run against the way the data will be used. A governance function that cannot say which of the five it checked, and how, has not checked data quality, however long it spent looking at the data. Passing these tests is still a narrower result than good coverage, provenance, lawful use, and fitness for purpose, each of which can fail even when every field passes every test here.</p>
+<p>These five dimensions test the data going into the model. They say nothing about the quality of the information coming out of it, and the two fail independently. A lender can hold accurate, complete, consistent, timely, and valid applicant data, run a model that predicts default well, reach a defensible denial, and still send the applicant a notice whose stated reasons are not the reasons the model weighed. That failure is explanation fidelity, which section 6.6 develops and which section 15.2’s FL-014 row leaves unverified in Meridian’s own evidence. No field-level test will find it.</p>
 </section>
 <section id="provenance-and-lineage" class="level2">
 <h2 class="anchored" data-anchor-id="provenance-and-lineage">5.4 Provenance and lineage</h2>
@@ -1300,7 +1301,7 @@ title/desc plus aria-labelledby convention used from fig-18-01 forward.
 <p>How to Govern AI · Foundations and Practical Guide to AI Governance</p>
 </div>   
     <div class="nav-footer-center">
-<p>Last updated 16 November 2026</p>
+<p>Last updated December 7, 2026</p>
 <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/shawnogunseye/GovAI/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li></ul></div></div>
     <div class="nav-footer-right">
 <p>© 2026 Shawn Ogunseye · All rights reserved</p>
